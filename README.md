@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm Vineeth Krishna V R
 
-<!--
-**vineeth-krishna-vr/vineeth-krishna-vr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm studying Computer Science and Engineering (Data Science) at PESCE, Mandya, and I'm based in Bengaluru. Most of what I build sits somewhere between AI and everyday problems.
 
-Here are some ideas to get you started:
+**Projects I'm working on**
+- **Indian Sign Language Converter** — real-time multi-sign sentence reconstruction in English, Kannada and Hindi, with voice input and a 3D avatar
+- **NexusAI** — a local-first desktop AI assistant built with Python, Ollama and LangGraph
+- **RAG Pipeline for HR & IT Query Routing** — SentenceTransformers, ChromaDB, Groq Llama-3.3-70b and FastAPI
+- **Loan Approval Prediction System** — a Streamlit app using ANN and Transformers with dynamic CSV ingestion
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tools I use:** Python · Java · C · SQL · R · FastAPI · Streamlit · Spark · Hadoop · MySQL · Git
+
+I'm looking for a Summer 2027 internship in software engineering or data science. Find me on [LinkedIn](https://www.linkedin.com/in/vineeth-krishna-vr/).
